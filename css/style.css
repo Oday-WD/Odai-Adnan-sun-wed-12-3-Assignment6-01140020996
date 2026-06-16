@@ -1,0 +1,711 @@
+/*********************** general**************** */
+* {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+:root {
+    --main-font: "Chakra Petch", sans-serif;
+    --second-font: "Days One", sans-serif;
+    --green-color1: #cbfe1c;
+    --green-color2: #A4CE1A;
+    --white-color1: #fff;
+}
+
+::selection {
+    background-color: var(--green-color1);
+    color: #000;
+}
+
+.chakra-petch {
+    font-family: "Chakra Petch";
+    font-style: normal;
+}
+
+.days-one {
+    font-family: var(--second-font);
+    font-style: normal;
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+/* colors text & bg*/
+.bg-dark1 {
+    background: #0b0e13;
+}
+
+.bg-dark2 {
+    background: #101827;
+}
+
+.bg-transparent1 {
+    background-color: transparent;
+}
+
+.bg-green1 {
+    background-color: var(--green-color1);
+}
+
+.text-green1 {
+    color: var(--green-color1);
+}
+
+.text-gray1 {
+    color: #d1d5dc;
+}
+
+.text-gray2 {
+    color: #99a1af;
+}
+
+.text-white1 {
+    color: var(--white-color1);
+}
+
+.border-green1 {
+    border-color: var(--green-color1);
+}
+
+.border-gray1 {
+    border-color: #1e2939 !important;
+}
+
+.border-gray2 {
+    border-color: #1e2939;
+}
+
+.border-1px {
+    border: 1px solid;
+}
+
+/* margin & padding & gap */
+.mx-120 {
+    margin-inline: 7.525rem;
+}
+
+.m-32 {
+    margin: 2rem;
+}
+
+.mt-32 {
+    margin-top: 2rem;
+}
+
+.mb-32 {
+    margin-bottom: 2rem;
+}
+
+.ms-32 {
+    margin-inline-start: 2rem;
+}
+
+.mb-48 {
+    margin-bottom: 3rem;
+}
+
+.mb-12 {
+    margin-bottom: 0.75rem;
+}
+
+.me-32 {
+    margin-inline-end: 2rem;
+}
+
+.pt-64 {
+    padding-top: 4rem;
+}
+
+.pt-32 {
+    padding-top: 2rem;
+}
+
+.py-80 {
+    padding-block: 5rem;
+}
+
+.py-64 {
+    padding-block: 4rem;
+}
+
+.py-12 {
+    padding-block: 0.75rem;
+}
+
+.p-32 {
+    padding: 2rem;
+}
+
+.gap-32 {
+    gap: 2rem;
+}
+
+.rounded-16 {
+    border-radius: 1rem;
+    -webkit-border-radius: 1rem;
+    -moz-border-radius: 1rem;
+    -ms-border-radius: 1rem;
+    -o-border-radius: 1rem;
+}
+
+.rounded-12 {
+    border-radius: 0.75rem;
+    -webkit-border-radius: 0.75rem;
+    -moz-border-radius: 0.75rem;
+    -ms-border-radius: 0.75rem;
+    -o-border-radius: 0.75rem;
+}
+
+.rounded-8 {
+    border-radius: 0.5rem;
+    -webkit-border-radius: 0.5rem;
+    -moz-border-radius: 0.5rem;
+    -ms-border-radius: 0.5rem;
+    -o-border-radius: 0.5rem;
+}
+
+.fs-30 {
+    font-size: 1.875rem;
+}
+
+.fs-20 {
+    font-size: 1.25rem;
+}
+
+.fs-18 {
+    font-size: 1.125rem;
+}
+
+.fs-16 {
+    font-size: 1rem;
+}
+
+.fs-14 {
+    font-size: 0.875rem;
+}
+
+.fs-12 {
+    font-size: 0.75rem;
+}
+
+/* ************************************ */
+.transition-all {
+    transition-property: all;
+    transition-timing-function: ease;
+    transition-duration: 300ms;
+}
+
+/* ******************btn***************** */
+.bg-btn1:hover {
+    background-color: var(--green-color2);
+}
+
+.bg-btn2:hover {
+    background-color: var(--green-color1);
+}
+
+.btn-shine {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.btn-shine:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn-shine:hover:before {
+    left: 100%;
+}
+
+.btn:focus-visible {
+    color: var(--green-color1);
+    border-color: var(--green-color1);
+}
+
+.btn-check:checked+.btn,
+.btn.active,
+.btn.show,
+.btn:first-child:active,
+:not(.btn-check)+.btn:active {
+    color: var(--green-color1);
+    border-color: var(--green-color1);
+}
+
+/* *****************title****************** */
+.line {
+    flex: 1;
+    max-width: 6rem;
+    height: 2px;
+}
+
+.line-left {
+    background: linear-gradient(to right, transparent, var(--green-color1));
+}
+
+.line-right {
+    background: linear-gradient(to left, transparent, var(--green-color1));
+}
+
+.title {
+    letter-spacing: 0.25rem;
+}
+
+/* ********************************************************************** */
+/* ******************************navbar******************* */
+.navbar .container-fluid .collapse .navbar-nav .nav-item a:hover,
+.nav-bar-icon:hover {
+    color: var(--green-color1);
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    color: var(--green-color1);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-toggler:hover .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(203, 254, 28, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* حذف البوردر */
+.navbar-toggler,
+.navbar-toggler:focus,
+.navbar-toggler:active {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* ******************************hero sec****************************** */
+.bg-img1 {
+    /*  استخدمت 
+    linear-gradient
+    عشان خلي الخلفيه لونه مظلم شوي*/
+    background-image: linear-gradient(#000000e0, #000000e0), url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bg-gradient1 {
+    background-image: linear-gradient(to right, var(--green-color1), #06df72);
+    padding: 0.25rem;
+    border-radius: 1rem;
+    -webkit-border-radius: 1rem;
+    -moz-border-radius: 1rem;
+    -ms-border-radius: 1rem;
+    -o-border-radius: 1rem;
+}
+
+.h-224 {
+    height: 14rem;
+}
+
+.direction1 {
+    bottom: -2rem;
+    left: 0.25rem;
+}
+
+/* **************************our games sec****************************** */
+.games-section {
+    padding: 30px;
+}
+
+.carousel-item {
+    width: 100%;
+    margin-right: -100%;
+    transition: transform 0.7s ease-in-out;
+    -webkit-transition: transform 0.7s ease-in-out;
+    -moz-transition: transform 0.7s ease-in-out;
+    -ms-transition: transform 0.7s ease-in-out;
+    -o-transition: transform 0.7s ease-in-out;
+}
+
+.carousel-item.active,
+.carousel-item-next,
+.carousel-item-prev {
+    display: flex;
+}
+
+.game-img {
+    height: 340px;
+    object-fit: cover;
+    border-radius: 1rem;
+    -webkit-border-radius: 1rem;
+    -moz-border-radius: 1rem;
+    -ms-border-radius: 1rem;
+    -o-border-radius: 1rem;
+}
+
+.game-card-effect:hover img {
+    transform: scale(1.08);
+    -webkit-transform: scale(1.08);
+    -moz-transform: scale(1.08);
+    -ms-transform: scale(1.08);
+    -o-transform: scale(1.08);
+}
+
+.effect-green1 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 66.666667%;
+    background: linear-gradient(to top, rgba(198, 255, 0, 0.8), rgba(198, 255, 0, 0.4), transparent);
+    opacity: 0;
+}
+
+.game-card-effect:hover .effect-green1 {
+    opacity: 1;
+}
+
+.tags1 {
+    position: absolute;
+    top: -32px;
+    left: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.game-card-effect:hover .tags1 {
+    top: 16px;
+}
+
+.tags1-min1 {
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    /* عشان اعطي ضبابيه */
+    backdrop-filter: blur(4px);
+    border-radius: 16px;
+    -webkit-border-radius: 16px;
+    -moz-border-radius: 16px;
+    -ms-border-radius: 16px;
+    -o-border-radius: 16px;
+}
+
+.game-name {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 24px;
+    transform: translateY(100%);
+    -webkit-transform: translateY(100%);
+    -moz-transform: translateY(100%);
+    -ms-transform: translateY(100%);
+    -o-transform: translateY(100%);
+}
+
+.game-card-effect:hover .game-name {
+    transform: translateY(0);
+}
+
+.border-game {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border: 3px solid transparent;
+    border-radius: 1rem;
+}
+
+.game-card-effect:hover .border-game {
+    border-color: var(--green-color1);
+}
+
+.nav-circle {
+    width: 3.25rem;
+    height: 3.25rem;
+    border: 2px solid #3a3f47;
+    background: transparent;
+    color: #3a3f47;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.4s;
+    -webkit-transition: all 0.4s;
+    -moz-transition: all 0.4s;
+    -ms-transition: all 0.4s;
+    -o-transition: all 0.4s;
+}
+
+.nav-circle:hover {
+    border-color: var(--green-color1);
+    color: var(--green-color1);
+}
+
+/* ************************what we do sec********************** */
+/* استخدمت 
+aspect-ratio
+عشان اخلي حجمه مربع و يحافظ على المساحة 1:1 
+اخلي العرض قد الارتفاع 
+اذا كان العرض 100 الارتفاع حيساوي 100 */
+.aspect-ratio-1 {
+    aspect-ratio: 1;
+}
+
+.wh-card1 {
+    width: 3rem;
+    height: 3rem;
+    background-color: #1E2939;
+    font-size: 1.25rem;
+}
+
+.wh-0 {
+    width: 0;
+    height: 0;
+}
+
+
+.arrow-1 {
+    top: -24px;
+    left: -24px;
+    border-top: 24px solid #4b5563;
+    border-right: 24px solid transparent;
+}
+
+
+.arrow-2 {
+    bottom: -24px;
+    right: -24px;
+    border-bottom: 24px solid #4b5563;
+    border-left: 24px solid transparent;
+}
+
+.effect-green2:hover {
+    border-color: var(--green-color1);
+}
+
+.effect-green2:hover .arrow-1 {
+    top: 16px;
+    left: 16px;
+    border-top-color: var(--green-color1);
+}
+
+.effect-green2:hover .arrow-2 {
+    bottom: 16px;
+    right: 16px;
+    border-bottom-color: var(--green-color1);
+}
+
+.effect-green2:hover .wh-card1 {
+    background-color: var(--green-color1);
+    color: #1E2939;
+}
+
+.green-line {
+    width: 80%;
+    max-width: 37.5rem;
+    height: 3px;
+    margin: auto;
+    margin-top: 3rem;
+    background: linear-gradient(90deg, transparent, var(--green-color1) 20%, var(--green-color1) 80%, transparent);
+    box-shadow: 0 0 10px var(--green-color1);
+}
+
+/* ********************* animation sec ********************** */
+@keyframes animation-left {
+    0% {
+        transform: translate(0);
+        -webkit-transform: translate(0);
+        -moz-transform: translate(0);
+        -ms-transform: translate(0);
+        -o-transform: translate(0);
+    }
+
+    100% {
+        transform: translate(-50%);
+        -webkit-transform: translate(-50%);
+        -moz-transform: translate(-50%);
+        -ms-transform: translate(-50%);
+        -o-transform: translate(-50%);
+    }
+}
+
+@keyframes animation-right {
+    0% {
+        transform: translate(-50%);
+        -webkit-transform: translate(-50%);
+        -moz-transform: translate(-50%);
+        -ms-transform: translate(-50%);
+        -o-transform: translate(-50%);
+    }
+
+    100% {
+        transform: translate(0%);
+        -webkit-transform: translate(0%);
+        -moz-transform: translate(0%);
+        -ms-transform: translate(0%);
+        -o-transform: translate(0%);
+    }
+}
+
+.animation-left {
+    animation: 20s linear infinite animation-left;
+    -webkit-animation: 20s linear infinite animation-left;
+}
+
+.animation-right {
+    animation: 20s linear infinite animation-right;
+    -webkit-animation: 20s linear infinite animation-right;
+}
+
+.fade-overlay-left {
+    position: absolute;
+    inset-block: 0;
+    left: 0;
+    width: 8rem;
+    background: linear-gradient(to right, #0b0e13, transparent);
+    z-index: 1;
+}
+
+.fade-overlay-right {
+    position: absolute;
+    inset-block: 0;
+    right: 0;
+    width: 8rem;
+    background: linear-gradient(to left, #0b0e13, transparent);
+    z-index: 1;
+}
+
+.wh-96 {
+    width: 6rem;
+    height: 6rem;
+}
+
+.bg-animation {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: -1;
+    height: 350px;
+    width: 1200px;
+    background-image: radial-gradient(in oklab, color-mix(in oklab, var(--green-color1) 85%, transparent) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.card3 {
+    height: 20rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* استخدمته عشان اخلي الكلاى مرصوص فوق بعضه بالطول
+حاولت بالترانسفورم روتيت لكن مازبط */
+.text-rotate {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+.layer1 {
+    position: absolute;
+    inset: 0;
+    transform: translateY(0);
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    background: inherit;
+    backdrop-filter: grayscale() brightness(.9);
+    transition: transform .8s cubic-bezier(.4, 0, .2, 1);
+    -webkit-transition: transform .8s cubic-bezier(.4, 0, .2, 1);
+    -moz-transition: transform .8s cubic-bezier(.4, 0, .2, 1);
+    -ms-transition: transform .8s cubic-bezier(.4, 0, .2, 1);
+    -o-transition: transform .8s cubic-bezier(.4, 0, .2, 1);
+}
+
+.card3:hover .layer1 {
+    transform: translateY(-100%);
+    -webkit-transform: translateY(-100%);
+    -moz-transform: translateY(-100%);
+    -ms-transform: translateY(-100%);
+    -o-transform: translateY(-100%);
+}
+
+/* ********************* constant us sec ********************** */
+.bg-dark3 {
+    background-color: #1E2939;
+}
+
+.bg-community {
+    background: linear-gradient(135deg, var(--green-color1), #06df72);
+}
+
+.wh-56 {
+    width: 3.5rem;
+    height: 3.5rem;
+}
+
+.wh-44 {
+    width: 2.75rem;
+    height: 2.75rem;
+}
+
+.social-icon:hover {
+    background-color: #1a1a1a !important;
+    transform: translateY(-3px);
+}
+
+.contact-input {
+    background-color: #364153;
+    border: 1px solid #4a5565;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+}
+
+.contact-input:focus {
+    background-color: #364153;
+    border-color: var(--green-color1);
+    color: #fff;
+    box-shadow: none;
+}
+
+.form-select {
+    color: #89909A;
+}
+
+.contact-input::placeholder {
+    color: #89909A;
+}
+
+.contact-checkbox {
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--green-color1);
+    cursor: pointer;
+}
+
+.bg-dark3 .border-top {
+    border-color: #364153 !important;
+}
+    /* ******************** footer **********************  */
+    .footer-link:hover {
+    color: var(--green-color1) !important;
+    transition: color 0.3s ease;
+}
+footer .border-top{
+    border-color: #1e2939 !important;
+}

@@ -1,0 +1,121 @@
+/* sm */
+@media (min-width: 576px) {
+    .border-sm-0 {
+        border: 0 !important;
+    }
+
+    .fs-sm-36 {
+        font-size: 2.25rem;
+    }
+
+    /************ hero sec**************** */
+    .h-300 {
+        height: 18.75rem;
+    }
+
+    .direction1 {
+        bottom: -1.5rem;
+        left: -1.5rem;
+    }
+}
+
+/* md */
+@media (min-width: 768px) {
+    .border-md-0 {
+        border: 0 !important;
+    }
+
+    .mb-md-32 {
+        margin-bottom: 2rem !important;
+    }
+
+    .mb-md-64 {
+        margin-bottom: 4rem;
+    }
+
+    .py-md-96 {
+        padding-block: 6rem;
+    }
+    .py-md-64 {
+        padding-block: 4rem;
+    }
+    .px-md-32 {
+        padding-inline: 2rem;
+    }
+
+    .fs-md-48 {
+        font-size: 3rem;
+    }
+
+    .fs-md-20 {
+        font-size: 1.25rem;
+    }
+
+    .w-md-auto {
+        width: auto !important;
+    }
+
+    /******************* hero sec *****************/
+    .bg-md-fixed {
+        background-attachment: fixed;
+    }
+
+    /* ************************what we do sec********************** */
+    .wh-card1 {
+        width: 4rem;
+        height: 4rem;
+        background-color: #1E2939;
+        font-size: 1.5rem;
+    }
+
+}
+
+/* lg */
+@media (min-width: 992px) {
+    .border-lg-0 {
+        border: 0 !important;
+    }
+
+    /********************* navbar ****************/
+    .font-icon1 {
+        font-size: 1.25rem;
+    }
+
+    .py-lg-12 {
+        padding-block: 0.75rem;
+    }
+
+    /********************* hero sec ****************/
+    .vh-lg-100 {
+        height: 100vh;
+    }
+
+    /********************* our games sec ****************/
+    .h-384 {
+        height: 24rem;
+    }
+
+
+}
+
+/* xl */
+@media (min-width: 1200px) {
+    .border-xl-0 {
+        border: 0 !important;
+    }
+
+    .fs-xl-36 {
+        font-size: 3.75rem;
+    }
+
+    .px-xl-32 {
+        padding-inline: 2rem;
+    }
+}
+
+/* xxl */
+@media (min-width: 1400px) {
+    .border-xxl-0 {
+        border: 0 !important;
+    }
+}
